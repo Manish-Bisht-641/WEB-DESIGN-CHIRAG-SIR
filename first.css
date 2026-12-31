@@ -1,0 +1,18 @@
+/* .box{
+    width: 50%;
+    border: 5px solid blue;
+    display: flex;
+    box-sizing: content-box;
+} */
+
+.box {
+    width: 50%;
+    box-sizing: content-box;
+}
+
+.box p {
+    border: 5px solid blue;
+    padding: 15px;
+    margin: 10px 0;
+    box-sizing:content-box;
+}
